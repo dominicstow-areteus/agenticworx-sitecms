@@ -1,0 +1,100 @@
+{
+  "eyebrow": "DATA. INTELLIGENCE. IMPACT.",
+  "heroTitle": "Value mining enterprise data with",
+  "heroHighlight": "AI process improvements",
+  "heroDescription": "We partner with enterprises to rapidly identify and activate untapped value, using trusted Agentic AI methodologies and proven IP for fast, measurable outcomes.",
+  "heroImage": "",
+  "primaryButtonText": "Explore our services",
+  "primaryButtonLink": "#services",
+  "secondaryButtonText": "Our approach",
+  "secondaryButtonLink": "#approach",
+  "pillars": [
+    {
+      "title": "Accelerate value",
+      "description": "Move from opportunities to business impact, faster.",
+      "icon": "zap",
+      "image": ""
+    },
+    {
+      "title": "Proven methodologies",
+      "description": "Practical frameworks and reusable IP that remove guesswork.",
+      "icon": "sparkles",
+      "image": ""
+    },
+    {
+      "title": "Enterprise-ready",
+      "description": "Security, governance and trust built in from the start.",
+      "icon": "shield",
+      "image": ""
+    },
+    {
+      "title": "Measurable impact",
+      "description": "Real business value, not experimentation for its own sake.",
+      "icon": "chart",
+      "image": ""
+    }
+  ],
+  "servicesLabel": "WHAT WE DO",
+  "servicesTitle": "From ambition to",
+  "servicesHighlight": "activation.",
+  "servicesIntro": "We connect the dots between data, AI and business value, helping organisations move from promising ideas to lasting results.",
+  "services": [
+    {
+      "title": "Data strategy & intelligence",
+      "description": "Turn fragmented enterprise data into a foundation for confident decisions and AI.",
+      "icon": "database",
+      "image": ""
+    },
+    {
+      "title": "Agentic AI consulting",
+      "description": "Discover and prioritise the AI opportunities that genuinely move your business forward.",
+      "icon": "bot",
+      "image": ""
+    },
+    {
+      "title": "Enterprise AI implementation",
+      "description": "Design, integrate and activate robust AI solutions in real enterprise workflows.",
+      "icon": "workflow",
+      "image": ""
+    },
+    {
+      "title": "AI operations & optimisation",
+      "description": "Govern, measure and continuously improve the performance of AI at scale.",
+      "icon": "trending",
+      "image": ""
+    }
+  ],
+  "approachLabel": "OUR APPROACH",
+  "approachTitle": "Designed for momentum.",
+  "approachHighlight": "Built for impact.",
+  "approachIntro": "A practical, outcome-led journey from identifying value to making it real.",
+  "steps": [
+    {
+      "title": "Discover",
+      "description": "Find high-value opportunities and define the outcomes that matter."
+    },
+    {
+      "title": "Design",
+      "description": "Build the right solution and operating model around enterprise realities."
+    },
+    {
+      "title": "Activate",
+      "description": "Launch quickly, prove value and drive adoption with confidence."
+    },
+    {
+      "title": "Scale",
+      "description": "Measure, optimise and grow impact across the enterprise."
+    }
+  ],
+  "whyLabel": "WHY AGENTICWORX",
+  "whyTitle": "Less hype.",
+  "whyHighlight": "More value.",
+  "whyLead": "AI changes what is possible. Execution determines what is valuable.",
+  "whyDescription": "We bring an enterprise mindset, trusted methods and hands-on expertise to help you realise value with clarity, speed and confidence.",
+  "whyButtonText": "Start a conversation",
+  "contactLabel": "LET’S CREATE WHAT’S NEXT",
+  "contactTitle": "Ready to unlock",
+  "contactHighlight": "what’s possible?",
+  "contactDescription": "Tell us where you see opportunity. We’ll help you turn it into outcomes.",
+  "contactButtonText": "Let’s talk"
+}

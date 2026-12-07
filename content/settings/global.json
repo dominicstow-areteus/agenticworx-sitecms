@@ -1,0 +1,15 @@
+{
+  "siteTitle": "AgenticWorx",
+  "seoDescription": "AgenticWorx helps enterprises unlock value from data and AI with process improvements and measurable outcomes.",
+  "logoOnDark": "/assets/agenticworx-logo-dark.png",
+  "logoOnLight": "/assets/agenticworx-logo-light.png",
+  "contactEmail": "hello@agenticworx.com",
+  "contactEmailVerified": false,
+  "navServices": "What we do",
+  "navApproach": "Our approach",
+  "navWhy": "Why AgenticWorx",
+  "navContact": "Contact",
+  "navButton": "Get in touch",
+  "footerCopyright": "AgenticWorx. All rights reserved.",
+  "purpleSpacerPx": 50
+}
